@@ -1,7 +1,7 @@
-# 🤖 AI Testing Engineer — Learning Journey
+# 🤖 AI Testing Engineer 
 
 > **Tejaswini** | QA Professional → AI Software Test Engineer  
-> 2.5+ years in QA · Cypress · FinTech · HealthTech · PropTech
+> 3+ years in QA · Cypress · FinTech · HealthTech · PropTech
 
 ---
 
@@ -53,8 +53,8 @@ I approach every AI concept through a **testing mindset**:
 
 ## 🔗 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://linkedin.com/in/YOUR_HANDLE)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=flat&logo=github)](https://github.com/YOUR_USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/tejaswini-mali-615833226/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=flat&logo=github)](https://github.com/tejaswini15801)
 
 ---
 
